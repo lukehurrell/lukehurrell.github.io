@@ -6,3 +6,4 @@ _build/
 Lab*.ipynb
 lab*.ipynb
 globalterrorismdb_0522dist.*
+ACLED Data*.csv
